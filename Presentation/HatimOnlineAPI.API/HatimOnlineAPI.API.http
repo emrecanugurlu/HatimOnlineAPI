@@ -1,0 +1,6 @@
+@HatimOnlineAPI.API_HostAddress = http://localhost:5299
+
+GET {{HatimOnlineAPI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
